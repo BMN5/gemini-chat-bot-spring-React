@@ -1,0 +1,5 @@
+react -vite js 
+used bootstrap,axios
+
+spring boot
+envuironment bariables lo api keys stored
